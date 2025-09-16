@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
+input {
+  padding: 8px;
+  margin-right: 5px;
+}
+button {
+  padding: 8px 10px;
+}
+li {
+  margin-top: 10px;
+}
